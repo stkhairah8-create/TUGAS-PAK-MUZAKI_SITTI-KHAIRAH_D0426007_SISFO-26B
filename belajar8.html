@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh Gambar di HTML</title>
+</head>
+<body>
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <img src="foto/foto1.jpeg" />
+  </p>
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar pilihan saya:</p>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnehA4NRl1ZcUGUkgz59nIJrBrhXUuI5slS0ak0WxMkQ&s=10.jpg">
+    <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar Candi Borobudur:</p>
+  <p>
+    <img src="" alt="Candi Borobudur" />
+  </p>
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <img src="foto/foto1.jpeg" width="200" height="150" alt="foto1"/>
+    <img src="foto/foto1.jpeg" width="150" height="100" alt="foto1"/>
+    <img src="foto/foto1.jpeg" width="50" height="50" alt="foto1"/>
+  </p>
+  <h1>Style Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <img src="foto/foto1.jpeg" style="width: 160px;border: 3px solid red;" />
+    <img src="foto/foto1.jpeg" style="width: 160px;border-radius: 10px;" />
+    <img src="foto/foto1.jpeg" style="width: 100px;height: 100px;border-radius: 100%;" />
+  </p>
+  <div style="background-image: url(images/sawah.jpg);">
+    <h1>Background dengan Gambar</h1>
+    <p>Halaman ini menggunakan gambar sebagai background</p>
+    <h1>Gambar Sebagai Link</h1>
+  <p>Coba klik gambar ini:</p>
+  <p>
+    <a href="https://www.petanikode.com">
+      <img src="images/sawah.jpg" width="160"/>
+    </a>
+  </p>
+  <h1>Gambar Sebagai Link</h1>
+  <p>Coba sentuh dan klik gambar ini:</p>
+  <p>
+    <img src="https://www.w3schools.com/html/workplace.jpg" usemap="#workmap"/>
+    <map name="workmap">
+      <area shape="rect" coords="34,44,270,350" title="Computer" href="#!">
+      <area shape="rect" coords="290,172,333,250" title="Phone" href="#!">
+      <area shape="circle" coords="337,300,44" title="Coffee" href="#!">
+    </map>
+  </p>
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <figure>
+      <img src="foto/foto1.jpeg" width="300" alt="Sawah"/>
+      <figcaption>Landscape sawah dan langit</figcaption>
+    </figure>
+  </p>
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+
+    <picture>
+      <source media="(min-width: 650px)" srcset="foto/foto1.jpeg">
+      <source media="(min-width: 450px)" srcset="foto/foto1.jpeg">
+      <img src="foto/foto1.jpeg">
+    </picture>
+
+  </p>
+  
+</body>
+</html>
